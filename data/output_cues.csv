@@ -1,7 +1,7 @@
 cue_id,kind,vessel,imo,start,end,lat,lon,radius_km,radius_capped,priority,reason,off_lat,off_lon,on_lat,on_lon,other_lat,other_lon,first_seen
 322b327931,ais_off,Arctic Mulan,9864837,2026-08-21 06:30:47+00:00,2026-08-21 23:21:12+00:00,46.1665,-18.3257,296.7,False,high,AIS off for 17 h,43.93037,-19.58076,48.40272,-17.07055,,,2026-11-06
 a4a8dace00,spoofing,Pola Maria,9897705,2026-08-09 09:06:17+00:00,2026-08-10 08:21:22+00:00,45.2434,47.7343,120.0,False,high,Impossible move: 923 km at 44 kn (POLA MARIA → POLA MARIA),,,,,53.4698,49.4941,2026-11-06
-1d40fabaa4,track_anomaly,Xiang Rong,9309021,2026-11-20 08:49:57+00:00,2026-11-20 20:49:57+00:00,70.4381,35.6789,43.8,False,medium,Reported 28 km from where its track expected it (95 % area 2 km),,,,,70.4874,34.95105,2026-11-26
+1d40fabaa4,track_anomaly,Xiang Rong,9309021,2026-11-20 08:49:57+00:00,2026-11-20 20:49:57+00:00,70.4381,35.6789,48.4,False,medium,Reported 37 km from where its track expected it (95 % area 2 km),,,,,70.41121,34.69517,2026-11-26
 f61c35c684,identity,Nova Energy,9324277,2026-07-24 12:11:22+00:00,2026-10-13 05:09:57+00:00,21.4475,109.5412,50.0,False,medium,Identity changed: NOVA ENERGY / 750833000 → ARCTIC ENERGY / 273122030,,,,,,,2026-11-06
 f2f0578449,silent,ALEXEY KOSYGIN,9904546,2026-11-13 23:48:18+00:00,2026-11-16 23:48:18+00:00,42.7442,132.9217,300.0,True,low,No record for 14 days (last: port visit),,,,,,,2026-12-02
 e86ae65b16,silent,Angara,9179842,2026-11-11 20:53:51+00:00,2026-11-14 20:53:51+00:00,36.9238,0.4869,300.0,True,low,No record for 16 days (last: loitering),,,,,,,2026-11-30
