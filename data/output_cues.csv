@@ -1,6 +1,6 @@
 cue_id,kind,vessel,imo,start,end,lat,lon,radius_km,radius_capped,priority,reason,off_lat,off_lon,on_lat,on_lon,other_lat,other_lon,first_seen
 322b327931,ais_off,Arctic Mulan,9864837,2026-08-21 06:30:47+00:00,2026-08-21 23:21:12+00:00,46.1665,-18.3257,296.7,False,high,AIS off for 17 h,43.93037,-19.58076,48.40272,-17.07055,,,2026-11-06
-1d40fabaa4,track_anomaly,Xiang Rong,9309021,2026-11-20 08:49:57+00:00,2026-11-20 20:49:57+00:00,70.4874,34.951,43.8,False,medium,Reported 28 km from where its track expected it (95 % area 2 km),,,,,70.43811,35.67888,2026-11-26
+1d40fabaa4,track_anomaly,Xiang Rong,9309021,2026-11-20 08:49:57+00:00,2026-11-20 20:49:57+00:00,70.4381,35.6789,48.4,False,medium,Reported 37 km from where its track expected it (95 % area 2 km),,,,,70.41121,34.69517,2026-11-26
 f61c35c684,identity,Nova Energy,9324277,2026-07-24 12:11:22+00:00,2026-10-13 05:09:57+00:00,21.4475,109.5412,50.0,False,medium,Identity changed: NOVA ENERGY / 750833000 → ARCTIC ENERGY / 273122030,,,,,,,2026-11-06
 d433938604,silent,Voskhod,9953511,2026-11-24 05:01:45+00:00,2026-11-27 05:01:45+00:00,21.4475,109.5412,300.0,True,low,No record for 14 days (last: port visit near Tieshan (China)),,,,,,,2026-12-12
 0f599f13e1,silent,Urartu,9353058,2026-11-23 13:02:02+00:00,2026-11-26 13:02:02+00:00,64.5032,40.5974,300.0,True,low,No record for 15 days (last: port visit near Arkhangelsk),,,,,,,2026-12-12
